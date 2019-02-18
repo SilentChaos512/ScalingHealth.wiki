@@ -15,7 +15,7 @@ The old Forge config system is gone, so everything has changed for those familia
 
 ## Do I have to restart the game?
 
-No, usually not. Scaling Health will reload config files automatically. Some settings may be stored in a way that requires a restart if performance is an issue. But must of the time, changes will take effect right after you save the file.
+No, usually not. Scaling Health will reload config files automatically. Some settings may be stored in a way that requires a restart if performance is an issue. But most of the time, changes will take effect right after you save the file.
 
 Config reloading is still a bit finicky. If changes fail to take effect, try adding a space after the value and saving again. Or edit a different value. For client settings you may want to exit the world first, as there is a small chance of crashing when making changes, but it's rare.
 
