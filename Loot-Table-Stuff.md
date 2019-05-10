@@ -1,3 +1,9 @@
+# Loot Tables (1.13+)
+
+Scaling Health adds a few loot tables associated with different types of mobs. These types are boss, hostile, and peaceful. Bosses should include anything that normally displays a boss health bar. Hostiles should match all monsters, and peacefuls are everything else, like animals and villagers.
+
+The loot tables can be found at `data/scalinghealth/loot_tables/bonus_drops`. The default tables can be found [here](https://github.com/SilentChaos512/ScalingHealth/tree/1.13/src/main/resources/data/scalinghealth/loot_tables/bonus_drops). To override them, just place files with the same names at the same location in your data pack.
+
 # Entity Properties
 Scaling Health currently adds two **entity properties** for loot tables: `scalinghealth:is_blight` and `scalinghealth:difficulty`. Both were added in version 1.3.24.
 ### `is_blight`
