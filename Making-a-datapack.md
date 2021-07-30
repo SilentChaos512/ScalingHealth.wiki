@@ -1,6 +1,6 @@
 # Brief introduction to datapacks
 
-A lot of Scaling Health's configurability comes from datapacks, the SH resources can [download](https://www.curseforge.com/minecraft/mc-mods/scaling-health/files/3306462) be downloaded here to get started.
+A lot of Scaling Health's configurability comes from datapacks, the SH resources can be [downloaded](https://www.curseforge.com/minecraft/mc-mods/scaling-health/files/3306462) to get started.
 
 The file can be unzipped then in the datapack folder, the `examples` folder contains a zip which is an actual datapack, that configures SH to not have heart crystals. More examples might be added later. The folder `pack name` is meant to be renamed, and will be the final pack folder. In it, there is an `assets` folder, which, unless making a resource pack is desired, can be entirely deleted. The `READ_ME` contains some other information about datapacks and some links to other resources.
 
