@@ -21,10 +21,11 @@ A more complicated example is the "mode" which is a Json object and will change 
 ```
 As of 30/7/21, type can be: `extrema`, `average`, `distance`, `distance_and_time` or `server_wide`.
 
-`extrema`: 
-requires a `radius` field greater or equal to 64
-optionally has a `min` field that defaults to true and can be used to make extrema be a maximum instead (so by default it's a minimum
-configuring the mode to be the maximum difficulty in a 256 radius would be:
+`extrema`:
+ - requires a `radius` field greater or equal to 64
+ - Optionally has a `min` field that defaults to true and can be used to make extrema be a maximum instead (so by default it's a minimum).
+
+Configuring the mode to be the maximum difficulty in a 256 radius would be:
 
 ```json
   "mode" : {
@@ -35,7 +36,9 @@ configuring the mode to be the maximum difficulty in a 256 radius would be:
 ```
 
 `average` and `distance` also require a `radius` field greater or equal to 64.
+
 `average` can optionally have a `weighted` field that defaults to true. If false a normal average is done in the radius, instead of a weighted one.
+
 `distance` can optionally have a `fromOrigin` field that defaults to false. If it's true, the difficulty will be calculated from the origin (x=0, z=0), instead of the world spawn.
 
 `server_wide` does not require any fields.
@@ -73,7 +76,7 @@ The bonus_drops subfolder contains more complicated loot tables, as they contain
 To deal with this easily, Ctrl+f can be used to search the text file for `heart` for instance and then those entries can be found and removed.
 
 ## Adding to tags
-Scaling Health has two tags, to determine what entities are exempt from being blights and from difficulty. These can be found in `data/scalinghealth/tags/entity_types/`. Adding to the list is simple and a mod like TOP will make it easier to find the registry name of the mob (it will be a name like `mod_id:the_mob_name`.
+Scaling Health has two tags, to determine what entities are exempt from being blights and from difficulty. These can be found in `data/scalinghealth/tags/entity_types/`. Adding to the list is simple and a mod like TOP will make it easier to find the registry name of the mob, it will be formatted as `mod_id:the_mob_name`.
 
 ## Adding the datapack
 Datapacks can be added by adding them to the `datapacks` folder of a world, it can also be added when first creating a singleplayer world in the datapack menu.
